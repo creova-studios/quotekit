@@ -1,7 +1,7 @@
 {
   "name": "quotekit",
-  "license": "UNLICENSED",
-  "private": true,
+  "license": "MIT",
+  "private": false,
   "version": "0.0.1",
   "type": "module",
   "scripts": {
